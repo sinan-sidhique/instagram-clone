@@ -1,0 +1,71 @@
+
+.main{
+    display: flex;
+}
+.navbar{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    width: 250px;
+    height: 720px;
+    padding-left: 30px;
+   border-right: 0.1px solid rgb(121, 116, 116);
+  
+}
+.navbar ul{
+    list-style: none;
+    
+}
+.navbar ul li{
+    margin-bottom: 30px;
+}
+.navbar ul li a{
+   text-decoration: none;
+   color: rgb(0, 0, 0);
+   font-size: 20px;
+}
+.navbar ul li img{
+    margin-left: 0;
+}
+header{
+     position: fixed;
+}
+.feed{
+    margin-left: 350px;
+    width: 780px;
+    height: 4100px;
+     border-right: 0.1px solid rgb(121, 116, 116);
+}
+.story{
+    width: 780px;
+}
+.story ul{
+    display: flex;
+    list-style: none;
+}
+.story ul li a{
+    text-decoration: none;
+    color: black;
+}
+.story ul li img{
+    margin-top: 20px;
+    width: 90px;
+}
+.story ul li span{
+    margin: 10px;
+    margin-left: 20px;
+}
+.posts{
+    width: 600px;
+}
+.post1{
+    margin-left: 50px;
+    width: 500px;
+    height: 700px;
+}
+.sug ul{
+    list-style: none;
+}
+.sug ul li a{
+    text-decoration: none;
+    color: black;
+}
